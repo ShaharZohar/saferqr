@@ -4,6 +4,8 @@
 
 # SaferQR
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **SaferQR** is a security-focused Android QR & barcode payload inspector built with **Kotlin**, **Jetpack Compose**, **CameraX**, **ML Kit Barcode Scanning (offline)**, **OkHttp**, and **Room**. It reveals what a QR code or barcode actually does before your phone opens a link, dials a number, or joins a Wi-Fi network.
 
 ## Key Features
@@ -33,3 +35,7 @@ See [demo/saferqr-demo.mp4](demo/saferqr-demo.mp4) for a live Android emulator w
 ```
 
 Debug APK output: `app/build/outputs/apk/debug/app-debug.apk`
+
+## License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
