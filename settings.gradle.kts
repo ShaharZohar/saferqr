@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "SafeQrInspector"
+rootProject.name = "SaferQR"
 include(":app")

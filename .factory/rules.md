@@ -1,4 +1,4 @@
-# .factory/rules.md — SafeQrInspector (Android)
+# .factory/rules.md — SaferQR (Android)
 
 Keep this file concise (<1,200 tokens) so local **Qwen** models preserve context window for code while staying aligned with **Gemini's** architectural plan.
 
@@ -8,7 +8,7 @@ Keep this file concise (<1,200 tokens) so local **Qwen** models preserve context
 * **Verify Before Finishing:** Every change must pass `./.factory/verify.sh` with exit code `0`.
 * **Never Push to `main`:** Open Draft PRs from `factory/<issue-id>` worktrees only (<=10 files, <=500 lines unless labeled `large-refactor`).
 
-## 2. Android / Compose (`com.safeqr.inspector`)
+## 2. Android / Compose (`com.saferqr.app`)
 * **Architecture:** Strict unidirectional data flow (`MVVM`). ViewModels expose immutable `StateFlow<UiState>`; Composables emit events via lambdas.
 * **Compose Best Practices:**
   * Always accept `modifier: Modifier = Modifier` in reusable Composables.

@@ -1,6 +1,6 @@
 # .factory/config.yaml — 24/7 Local-First Software Factory Config
 factory:
-  name: safe-qr-inspector
+  name: saferqr
   platform: android
   default_branch: main
   branch_prefix: factory/
