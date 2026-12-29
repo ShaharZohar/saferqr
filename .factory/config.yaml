@@ -1,0 +1,29 @@
+# .factory/config.yaml — 24/7 Local-First Software Factory Config
+factory:
+  name: safe-qr-inspector
+  platform: android
+  default_branch: main
+  branch_prefix: factory/
+  draft_pr_only: true
+  never_push_to_main: true
+
+models:
+  main: gemini/gemini-2.5-pro
+  fast_cloud: gemini/gemini-2.5-flash
+  local_coder: ollama/qwen3-coder:30b
+  local_fast: ollama/qwen3:14b
+  fallback_local_coder: ollama/gemma4:31b
+  fallback_local_fast: ollama/qwen2.5:7b
+
+limits:
+  max_turns: 15
+  timeout_seconds: 900
+  max_local_retries: 3
+  max_diff_files: 10
+  max_diff_lines: 500
+
+labels:
+  ready: factory-ready
+  done: factory-done
+  escalate: needs-gemini
+  large_refactor: large-refactor
